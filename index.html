@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Persiapan Masuk UNIMED</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            🎓 Prep UNIMED
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#persiapan">Persiapan</a></li>
+            <li><a href="#checklist">Checklist</a></li>
+            <li><a href="#jadwal">Jadwal</a></li>
+            <li><a href="#tips">Tips</a></li>
+        </ul>
+
+        <button id="menuButton" class="menu-button">
+            ☰
+        </button>
+    </nav>
+
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <span class="badge">
+                🚀 Persiapan Mahasiswa Baru
+            </span>
+
+            <h1>
+                Siapkan Dirimu<br>
+                Menuju <span>UNIMED</span>
+            </h1>
+
+            <p>
+                Website sederhana untuk membantu kamu
+                mempersiapkan diri masuk Universitas Negeri Medan
+                dengan lebih teratur dan konsisten.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#checklist" class="btn btn-primary">
+                    Mulai Persiapan
+                </a>
+
+                <a href="#jadwal" class="btn btn-outline">
+                    Lihat Jadwal
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="card-icon">🎯</div>
+
+            <h3>Target Utama</h3>
+
+            <p>
+                Masuk UNIMED dan mendapatkan
+                program studi impianmu.
+            </p>
+
+            <div class="mini-progress">
+                <div id="heroProgress"></div>
+            </div>
+
+            <strong id="heroProgressText">0%</strong>
+
+        </div>
+
+    </section>
+
+
+    <!-- PERSIAPAN -->
+    <section id="persiapan" class="section">
+
+        <div class="section-header">
+
+            <span class="section-label">
+                PERSIAPAN
+            </span>
+
+            <h2>
+                Apa Saja yang Harus Disiapkan?
+            </h2>
+
+            <p>
+                Fokus pada beberapa hal penting sebelum
+                mengikuti proses seleksi.
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon">📚</div>
+
+                <h3>Belajar</h3>
+
+                <p>
+                    Buat jadwal belajar yang konsisten
+                    dan prioritaskan materi yang belum dikuasai.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">📝</div>
+
+                <h3>Latihan Soal</h3>
+
+                <p>
+                    Kerjakan soal secara rutin untuk
+                    meningkatkan kemampuan dan kecepatan.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">📄</div>
+
+                <h3>Dokumen</h3>
+
+                <p>
+                    Siapkan dokumen dan data yang dibutuhkan
+                    untuk proses pendaftaran.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">🧠</div>
+
+                <h3>Mental</h3>
+
+                <p>
+                    Jaga kesehatan, tidur cukup, dan
+                    tetap percaya diri selama persiapan.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CHECKLIST -->
+    <section id="checklist" class="section section-blue">
+
+        <div class="section-header">
+
+            <span class="section-label light">
+                CHECKLIST
+            </span>
+
+            <h2>
+                Checklist Persiapan
+            </h2>
+
+            <p>
+                Centang target yang sudah kamu selesaikan.
+            </p>
+
+        </div>
+
+
+        <div class="checklist-box">
+
+            <div class="check-item">
+                <input type="checkbox" id="check1">
+                <label for="check1">
+                    Menentukan program studi yang dituju
+                </label>
+            </div>
+
+
+            <div class="check-item">
+                <input type="checkbox" id="check2">
+                <label for="check2">
+                    Mencari informasi jalur masuk
+                </label>
+            </div>
+
+
+            <div class="check-item">
+                <input type="checkbox" id="check3">
+                <label for="check3">
+                    Mencatat jadwal pendaftaran
+                </label>
+            </div>
+
+
+            <div class="check-item">
+                <input type="checkbox" id="check4">
+                <label for="check4">
+                    Menyiapkan dokumen
+                </label>
+            </div>
+
+
+            <div class="check-item">
+                <input type="checkbox" id="check5">
+                <label for="check5">
+                    Membuat jadwal belajar
+                </label>
+            </div>
+
+
+            <div class="check-item">
+                <input type="checkbox" id="check6">
+                <label for="check6">
+                    Latihan soal secara rutin
+                </label>
+            </div>
+
+
+            <div class="check-item">
+                <input type="checkbox" id="check7">
+                <label for="check7">
+                    Mengikuti tryout
+                </label>
+            </div>
+
+
+            <div class="check-item">
+                <input type="checkbox" id="check8">
+                <label for="check8">
+                    Mengevaluasi hasil latihan
+                </label>
+            </div>
+
+
+            <!-- PROGRESS -->
+            <div class="progress-container">
+
+                <div class="progress-info">
+                    <span>Progress</span>
+                    <strong id="progressText">0%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progress"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TARGET -->
+    <section class="section">
+
+        <div class="target">
+
+            <div>
+
+                <span class="section-label">
+                    TARGET
+                </span>
+
+                <h2>
+                    Apa Program Studi Impianmu?
+                </h2>
+
+                <p>
+                    Tulis target program studi yang ingin kamu perjuangkan.
+                </p>
+
+            </div>
+
+
+            <div class="target-form">
+
+                <input
+                    type="text"
+                    id="targetInput"
+                    placeholder="Contoh: Pendidikan Matematika"
+                >
+
+                <button id="saveTarget" class="btn btn-primary">
+                    Simpan Target
+                </button>
+
+                <p id="targetMessage"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JADWAL -->
+    <section id="jadwal" class="section">
+
+        <div class="section-header">
+
+            <span class="section-label">
+                JADWAL
+            </span>
+
+            <h2>
+                Jadwal Belajar Mingguan
+            </h2>
+
+            <p>
+                Sesuaikan jadwal ini dengan kemampuan dan kebutuhanmu.
+            </p>
+
+        </div>
+
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Hari</th>
+                        <th>Materi</th>
+                        <th>Durasi</th>
+                        <th>Target</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Senin</td>
+                        <td>Penalaran</td>
+                        <td>2 Jam</td>
+                        <td>30 Soal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Selasa</td>
+                        <td>Literasi</td>
+                        <td>2 Jam</td>
+                        <td>Latihan Bacaan</td>
+                    </tr>
+
+                    <tr>
+                        <td>Rabu</td>
+                        <td>Matematika</td>
+                        <td>2 Jam</td>
+                        <td>30 Soal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Kamis</td>
+                        <td>Bahasa Inggris</td>
+                        <td>1 Jam</td>
+                        <td>Vocabulary</td>
+                    </tr>
+
+                    <tr>
+                        <td>Jumat</td>
+                        <td>Review</td>
+                        <td>1 Jam</td>
+                        <td>Review Materi</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sabtu</td>
+                        <td>Tryout</td>
+                        <td>3 Jam</td>
+                        <td>Simulasi</td>
+                    </tr>
+
+                    <tr>
+                        <td>Minggu</td>
+                        <td>Evaluasi</td>
+                        <td>1 Jam</td>
+                        <td>Analisis Kesalahan</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- TIPS -->
+    <section id="tips" class="section section-gray">
+
+        <div class="section-header">
+
+            <span class="section-label">
+                TIPS
+            </span>
+
+            <h2>
+                Tips Agar Persiapan Lebih Maksimal
+            </h2>
+
+        </div>
+
+
+        <div class="tips">
+
+            <div class="tip">
+                <span>01</span>
+                <h3>Konsisten</h3>
+                <p>
+                    Belajar sedikit tetapi rutin lebih baik
+                    daripada belajar banyak hanya sesekali.
+                </p>
+            </div>
+
+
+            <div class="tip">
+                <span>02</span>
+                <h3>Evaluasi</h3>
+                <p>
+                    Catat kesalahan dari setiap latihan
+                    agar tidak mengulang kesalahan yang sama.
+                </p>
+            </div>
+
+
+            <div class="tip">
+                <span>03</span>
+                <h3>Gunakan Timer</h3>
+                <p>
+                    Latihan dengan batas waktu agar terbiasa
+                    mengerjakan soal secara efektif.
+                </p>
+            </div>
+
+
+            <div class="tip">
+                <span>04</span>
+                <h3>Istirahat</h3>
+                <p>
+                    Jangan lupa tidur cukup dan menjaga
+                    kesehatan selama masa persiapan.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>🎓 Prep UNIMED</h2>
+
+        <p>
+            Persiapkan hari ini, raih kampus impianmu.
+        </p>
+
+        <p class="copyright">
+            © 2026 Prep UNIMED
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
